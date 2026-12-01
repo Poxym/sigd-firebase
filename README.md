@@ -1,3 +1,5 @@
+> Integración 30/11/2026: ver [compatibilidad Django/Angular](docs/INTEGRACION_DJANGO.md) y los ADR-010/ADR-011 del repositorio del sistema. Los resultados de abajo conservan la validación histórica; no equivalen a un despliegue institucional.
+
 # SIGD Firebase
 
 Implementación del mismo modelo lógico con colecciones Firestore y archivos en Cloud Storage. Cada tabla se traduce a una colección raíz `{tabla}/{id}`; las relaciones mantienen IDs estables. `modelo/firebase-mapping.json` detalla las 58 colecciones y sus referencias. El diagrama relacional oficial (notación pata de gallo, vista general y una lámina por dominio) está en `modelo/diagrama_relacional/SIGD_Diagrama_Relacional.pdf`; las láminas `modelo/SIGD_*_CORREGIDO_v2.pdf` son una versión anterior.
